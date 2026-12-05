@@ -1,4 +1,4 @@
-# Write-up of the TryHackMe room — Hashing Basics
+# TryHackMe- Hashing Basics Walkthrough
 New week, new room- I present to you the Hashing Basics room.
 ## Task 1- Introduction
 We start by starting the lab machine and logging in with ssh.
