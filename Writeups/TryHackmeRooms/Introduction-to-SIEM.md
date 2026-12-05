@@ -1,4 +1,4 @@
-# Tryhackme Introduction to SIEM walkthrough with answers
+# Tryhackme- Introduction to SIEM Walkthrough
 
 Hello. I’m almost 80% through the whole cybersecurity 101 course, so you might receive some more defensive security walkthroughs for a while. Today I bring to you Introduction to SIEM.
 
