@@ -1,4 +1,4 @@
-# OWASP Top 10 2025: Insecure Data Handling TryHackMe walkthrough
+# TryHackMe- OWASP Top 10 2025: Insecure Data Handling Walkthrough
 95% through the path now! Today I bring to you this walkthrough (not going to repeat the topic it's too long).
 ## Task 1 Introduction
 We will learn about elements relating to application behaviour and user input. And we will cover them, learn how to prevent them and try exploiting them!
