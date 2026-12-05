@@ -1,4 +1,4 @@
-# TryHackme walkthrough with answers- SQL Injection Introduction
+# TryHackme- SQL Injection Introduction Walkthrough
 
 Hi! Writing another walkthrough for this week.
 
