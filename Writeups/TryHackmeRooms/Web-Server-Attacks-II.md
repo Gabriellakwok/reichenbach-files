@@ -1,4 +1,4 @@
-# TryHackMe- Web Server Attacks -II
+# TryHackMe- Web Server Attacks-II Walkthrough
 Been busy lately… managed to publish this today. Look at my Linkedin account and you’ll see that I’ve been flying through rooms, but I was too lazy to pause and write about them 🙃
 
 ## Task 1 Introduction
