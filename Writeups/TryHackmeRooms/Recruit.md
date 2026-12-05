@@ -1,4 +1,4 @@
-# Recruit Tryhackme walkthrough
+# TryHackMe- Recruit Walkthrough
 _Infiltrate Recruit’s new portal. Map the site, hunt for flaws, and gain unauthorised access._
 
 This is my first not-guided room. Yay.
