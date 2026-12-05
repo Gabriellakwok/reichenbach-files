@@ -1,4 +1,4 @@
-# Room Walkthrough- Tcpdump the Basics
+# TryHackMe- Tcpdump The Basics Walkthrough
 Before you read: there are some spoilers here- try to understand everything before actually typing in the answer!
 ## Introduction
 I started my attacker machine and lab machine first, and connected to ssh. (basically running “ssh@ip_address_of_lab_machine”, then providing the credentials once prompted.
