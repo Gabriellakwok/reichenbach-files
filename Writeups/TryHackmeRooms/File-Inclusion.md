@@ -1,4 +1,4 @@
-# TryHackMe- File Inclusion walkthrough
+# TryHackMe- File Inclusion Walkthrough
 This room was challenging so I chose it for this week's writeup.
 
 ## Task 1 Introduction
